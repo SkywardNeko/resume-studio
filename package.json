@@ -7,9 +7,9 @@
   "keywords": ["resume", "cv", "pdf", "latex", "vue", "typography"],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fanqiNO1/resume-studio.git"
+    "url": "git+https://github.com/SkywardNeko/resume-studio.git"
   },
-  "homepage": "https://github.com/fanqiNO1/resume-studio#readme",
+  "homepage": "https://github.com/SkywardNeko/resume-studio#readme",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",

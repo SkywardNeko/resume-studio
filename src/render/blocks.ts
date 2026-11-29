@@ -110,9 +110,9 @@ export type Block =
  *
  * 用行内标记而不是预先生成 DOM：保持 Block 是纯数据，便于序列化与测试。
  *
- * 匹配用「归一化后相等」而不是原样比较：作者列表里写的是 "Qi Fan"，
- * 而用户填的可能是 "Qi  Fan"、"Q.Fan" 或大小写不同 —— 这些都该认成同一个人。
- * 但只比归一化后的**整体**，不做子串匹配：作者 "Qi Fanqi" 不该被 "Qi Fan" 命中。
+ * 匹配用「归一化后相等」而不是原样比较：作者列表里写的是 "Sample Person"，
+ * 而用户填的可能是 "Sample  Person"、"S.Person" 或大小写不同 —— 这些都该认成同一个人。
+ * 但只比归一化后的**整体**，不做子串匹配：作者 "Sample Person II" 不该被 "Sample Person" 命中。
  */
 function formatAuthors(authors: string[], selfNames: string[], bold: boolean): string {
   if (authors.length === 0) return ''

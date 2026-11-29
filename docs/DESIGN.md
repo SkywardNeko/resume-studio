@@ -269,7 +269,7 @@ JSON 统一：UTF-8、2 空格缩进、key 顺序稳定、数组顺序即语义�
 > - v5.1 追加删除：`education.rank`、`education.bullets`（教育条目不需要子要点）、`publication.status`（三档里只有 `underReview` 会渲染出「(在投)」，而会议名本身已说明状态 —— `arXiv preprint, 2026` 就是预印本）
 > - v5.1 追加实现：`publication.links`（纯 URL 数组）渲染成**会议名后的链接图标**。位置与形式的理由见下方说明
 > - 保留：`photo` + `layout.showPhoto`、`layout.pageNumber`、`templateOverrides` —— 都是有明确计划的 TODO（§12）；`aliases` 在用（作者名标记），只是暂无编辑器入口
-> - 复活：`basics.nameEn`（英文名）—— 论文作者列表里写的是英文名（"Qi Fan"），而抬头写的是中文名，只靠 `basics.name` 匹配不上，"自己的名字加下划线"就没了效果。现在它在编辑器里是一个独立输入槽，**不进 PDF**：只参与作者名匹配。它的作用是可见的（下划线会出现在预览里），所以不算 v5 删掉的"填了没反应"那类字段
+> - 复活：`basics.nameEn`（英文名）—— 论文作者列表里写的是英文名（"Sample Person"），而抬头写的是中文名，只靠 `basics.name` 匹配不上，"自己的名字加下划线"就没了效果。现在它在编辑器里是一个独立输入槽，**不进 PDF**：只参与作者名匹配。它的作用是可见的（下划线会出现在预览里），所以不算 v5 删掉的"填了没反应"那类字段
 
 **论文渲染模式（作者列表始终完整展示）**
 

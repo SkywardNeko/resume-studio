@@ -81,7 +81,7 @@ export const useResumeStore = defineStore('resume', () => {
   /**
    * 「自己」的名字候选：中文名 + 英文名 + 别名。
    *
-   * 论文作者列表里写的是英文名（"Qi Fan"），而抬头写的是中文名，
+   * 论文作者列表里写的是英文名（"Sample Person"），而抬头写的是中文名，
    * 所以两个都要参与匹配。
    */
   const selfNames = computed(() => {

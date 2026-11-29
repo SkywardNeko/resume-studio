@@ -276,7 +276,7 @@ function confirmDeleteItem(): void {
       <FieldInput
         label="英文名（用于论文成果下划线作者名）"
         :model-value="profile.basics.nameEn"
-        placeholder="如 Qi Fan"
+        placeholder="如 Sample Person"
         @update:model-value="
           profile.basics.nameEn = $event;
           store.touchProfile()
